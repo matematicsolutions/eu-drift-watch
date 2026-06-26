@@ -2,8 +2,8 @@
   "generated": "2026-06-26",
   "jurisdictions": 9,
   "total_acts": 33,
-  "total_ok": 33,
-  "all_green": true,
+  "total_ok": 29,
+  "all_green": false,
   "skipped": [],
   "results": [
     {
@@ -26,9 +26,9 @@
       "jurisdiction": "ES",
       "source": "BOE (Boletin Oficial del Estado) - datosabiertos API",
       "acts": 4,
-      "ok": 4,
-      "status": "OK",
-      "exit": 0
+      "ok": 0,
+      "status": "DRIFT",
+      "exit": 1
     },
     {
       "jurisdiction": "FI",
