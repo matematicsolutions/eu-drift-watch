@@ -3,6 +3,8 @@
   "jurisdictions": 9,
   "total_acts": 33,
   "total_ok": 33,
+  "drift_jurisdictions": 0,
+  "unreachable_jurisdictions": 0,
   "all_green": true,
   "skipped": [],
   "results": [

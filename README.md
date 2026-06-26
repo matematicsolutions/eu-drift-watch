@@ -68,7 +68,9 @@ Requires Node 18+ and [`uv`](https://docs.astral.sh/uv/) (for `uvx`). Each conne
 
 ## CI
 
-`.github/workflows/drift-watch.yml` runs `aggregate.mjs` on the first of each month (and on demand). It fails the job on any drift and uploads `report.json`. France is included only if `FR_ELI_CLIENT_ID` / `FR_ELI_CLIENT_SECRET` are set as repository secrets.
+`.github/workflows/drift-watch.yml` runs `aggregate.mjs` on the first of each month (and on demand), then commits the refreshed `badge.json` back to `main`. France is included only if `FR_ELI_CLIENT_ID` / `FR_ELI_CLIENT_SECRET` are set as repository secrets.
+
+The job distinguishes a real change from a flaky source. A government API that times out or 500s is retried, then classified as **unreachable** (yellow badge), and the job still passes — a momentary outage is not a legal drift and should not page anyone. Only a real **drift** — an act that resolves but no longer carries its recorded title — turns the badge red and fails the job. So a failure email means a statute actually changed, not that a server hiccuped.
 
 ## Registry format
 
