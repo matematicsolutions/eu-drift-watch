@@ -1,12 +1,10 @@
 {
   "generated": "2026-06-26",
-  "jurisdictions": 8,
-  "total_acts": 32,
-  "total_ok": 32,
+  "jurisdictions": 9,
+  "total_acts": 33,
+  "total_ok": 33,
   "all_green": true,
-  "skipped": [
-    "FR"
-  ],
+  "skipped": [],
   "results": [
     {
       "jurisdiction": "AT",
@@ -37,6 +35,14 @@
       "source": "Finlex open data (opendata.finlex.fi, Akoma Ntoso)",
       "acts": 4,
       "ok": 4,
+      "status": "OK",
+      "exit": 0
+    },
+    {
+      "jurisdiction": "FR",
+      "source": "Legifrance via PISTE (api.piste.gouv.fr) - OAuth2",
+      "acts": 1,
+      "ok": 1,
       "status": "OK",
       "exit": 0
     },
