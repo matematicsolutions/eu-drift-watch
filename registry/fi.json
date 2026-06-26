@@ -1,0 +1,13 @@
+{
+  "jurisdiction": "FI",
+  "source": "Finlex open data (opendata.finlex.fi, Akoma Ntoso)",
+  "package": "fi-eli-mcp",
+  "getTool": "fi_get_act",
+  "_note": "Finlex adresowany year+number (brak free-text); rejestr trzyma year/number, sprawdzamy fi_get_act. Tryb get (deterministyczny). UWAGA: Finlandia dwujezyczna - konektor zwraca tytul kanoniczny (czesto SZWEDZKI: Dataskyddslag=Tietosuojalaki). `expect` = faktyczny tytul zwracany przez zrodlo (snapshot), nie zgadniety - to baseline driftu.",
+  "acts": [
+    { "id": "TSL2018", "args": { "year": 2018, "number": 1050 }, "expect": "Dataskyddslag" },
+    { "id": "PERUSTUS", "args": { "year": 1999, "number": 731 }, "expect": "Finlands grundlag" },
+    { "id": "HALLINTO", "args": { "year": 2003, "number": 434 }, "expect": "Förvaltningslag" },
+    { "id": "TYOSOPIM", "args": { "year": 2001, "number": 55 }, "expect": "Työsopimuslaki" }
+  ]
+}

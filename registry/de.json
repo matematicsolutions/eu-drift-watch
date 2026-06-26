@@ -1,0 +1,14 @@
+{
+  "jurisdiction": "DE",
+  "source": "NeuRIS (rechtsinformationen.bund.de)",
+  "package": "de-eli-mcp",
+  "getTool": "de_get_act",
+  "searchTool": "de_search",
+  "_note": "ELI-mode (deterministyczny) preferowany - rejestr trzyma ELI, sprawdzamy de_get_act. Search-mode tylko fallback (zaszumiony). Kuracja ELI per akt = sedno Drift-Watch. NeuRIS to dataset BETA: rdzeniowe kodeksy (BGB/StGB/HGB/GG) NIE sa jeszcze w zbiorze - kotwicami sa flagowe akty federalne, ktore realnie zwracaja sie z API.",
+  "acts": [
+    { "id": "BDSG", "args": { "eli": "eli/bund/bgbl-1/2017/s2097/2025-01-01/1/deu" }, "expect": "Bundesdatenschutzgesetz" },
+    { "id": "VStGB", "args": { "eli": "eli/bund/bgbl-1/2002/s2254/2024-08-03/1/deu" }, "expect": "Völkerstrafgesetzbuch" },
+    { "id": "GmbHG", "args": { "eli": "eli/bund/banz-at/1892/s477/2025-01-01/1/deu" }, "expect": "Gesetz betreffend die Gesellschaften mit beschränkter Haftung" },
+    { "id": "DDG", "args": { "eli": "eli/bund/bgbl-1/2024/149/2026-03-31/1/deu" }, "expect": "Digitale-Dienste-Gesetz" }
+  ]
+}

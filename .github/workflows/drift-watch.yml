@@ -1,0 +1,45 @@
+name: drift-watch
+
+# Cross-EU statute-watch: monthly check that anchor statutes still exist under
+# their recorded title in each national source. Fails the job on any drift.
+
+on:
+  schedule:
+    - cron: "0 6 1 * *" # 06:00 UTC on the 1st of every month
+  workflow_dispatch: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install uv (for uvx)
+        uses: astral-sh/setup-uv@v5
+
+      - name: Cross-EU drift check
+        # France is included automatically when PISTE secrets are present.
+        env:
+          FR_ELI_CLIENT_ID: ${{ secrets.FR_ELI_CLIENT_ID }}
+          FR_ELI_CLIENT_SECRET: ${{ secrets.FR_ELI_CLIENT_SECRET }}
+          FR_ELI_OAUTH_URL: ${{ secrets.FR_ELI_OAUTH_URL }}
+          FR_ELI_BASE_URL: ${{ secrets.FR_ELI_BASE_URL }}
+        run: |
+          if [ -n "$FR_ELI_CLIENT_ID" ] && [ -n "$FR_ELI_CLIENT_SECRET" ]; then
+            node aggregate.mjs --all
+          else
+            node aggregate.mjs
+          fi
+
+      - name: Upload drift report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: drift-report
+          path: |
+            report.json
+            badge.json

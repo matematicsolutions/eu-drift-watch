@@ -1,0 +1,11 @@
+{
+  "jurisdiction": "FR",
+  "source": "Legifrance via PISTE (api.piste.gouv.fr) - OAuth2",
+  "package": "fr-eli-mcp",
+  "getTool": "fr_get_act",
+  "requiresCreds": true,
+  "_note": "Francja wymaga credentials PISTE (OAuth2 client_credentials) - rejestr WYLACZONY z domyslnego/CI biegu (brak sekretu w CI). Uruchom `node aggregate.mjs --all` ze zmiennymi FR_ELI_CLIENT_ID/FR_ELI_CLIENT_SECRET (+ FR_ELI_OAUTH_URL/FR_ELI_BASE_URL dla sandbox/prod) w srodowisku. text_id = LEGITEXT (LODA). expect = snapshot tytulu zwroconego przez Legifrance.",
+  "acts": [
+    { "id": "REPNUM2016", "args": { "text_id": "LEGITEXT000033205014" }, "expect": "République numérique" }
+  ]
+}

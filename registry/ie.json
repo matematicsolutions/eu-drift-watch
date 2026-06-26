@@ -1,0 +1,13 @@
+{
+  "jurisdiction": "IE",
+  "source": "Irish Statute Book (irishstatutebook.ie)",
+  "package": "ie-eli-mcp",
+  "getTool": "ie_get_act",
+  "_note": "Irish Statute Book adresowany year+number+doc_type (brak free-text search; ELI = sciezka URL /eli/{year}/{type}/{number}/...). doc_type domyslnie 'act' (vs 'si'). Tryb get (deterministyczny). `expect` = faktyczny tytul zwracany przez zrodlo na zywo (snapshot, nie zgadniety) - baseline driftu. UWAGA: ISB bywa wolny (~600KB XML/akt, cache 24h) i czasem rzuca transient ConnectTimeout - powtorz check raz/dwa.",
+  "acts": [
+    { "id": "DPA2018", "args": { "year": 2018, "number": 7 }, "expect": "DATA PROTECTION ACT 2018" },
+    { "id": "COMP2014", "args": { "year": 2014, "number": 38 }, "expect": "Companies Act 2014" },
+    { "id": "THEFT2001", "args": { "year": 2001, "number": 50 }, "expect": "CRIMINAL JUSTICE (THEFT AND FRAUD OFFENCES) ACT, 2001" },
+    { "id": "TCA1997", "args": { "year": 1997, "number": 39 }, "expect": "TAXES CONSOLIDATION ACT, 1997" }
+  ]
+}

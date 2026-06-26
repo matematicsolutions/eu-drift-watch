@@ -1,0 +1,43 @@
+{
+  "jurisdiction": "AT",
+  "source": "RIS Bundesrecht (data.bka.gv.at)",
+  "package": "at-eli-mcp",
+  "searchTool": "at_search",
+  "acts": [
+    {
+      "id": "DSG",
+      "mode": "search",
+      "tool": "at_search",
+      "args": { "query": { "titel": "Datenschutzgesetz", "page_size": "Ten" } },
+      "expect": "Datenschutzgesetz"
+    },
+    {
+      "id": "StGB",
+      "mode": "search",
+      "tool": "at_search",
+      "args": { "query": { "titel": "Strafgesetzbuch", "page_size": "Ten" } },
+      "expect": "Strafgesetzbuch"
+    },
+    {
+      "id": "BVG",
+      "mode": "search",
+      "tool": "at_search",
+      "args": { "query": { "titel": "Bundes-Verfassungsgesetz", "page_size": "Ten" } },
+      "expect": "Bundes-Verfassungsgesetz"
+    },
+    {
+      "id": "ABGB",
+      "mode": "search",
+      "tool": "at_search",
+      "args": { "query": { "titel": "Allgemeinen bürgerlichen Gesetzbuches", "page_size": "Ten" } },
+      "expect": "bürgerlichen Gesetzbuches"
+    },
+    {
+      "id": "AVG",
+      "mode": "search",
+      "tool": "at_search",
+      "args": { "query": { "titel": "Allgemeinen Verwaltungsverfahrensgesetzes 1991", "page_size": "Ten" } },
+      "expect": "Verwaltungsverfahrensgesetzes 1991"
+    }
+  ]
+}

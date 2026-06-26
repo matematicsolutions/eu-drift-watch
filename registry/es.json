@@ -1,0 +1,12 @@
+{
+  "jurisdiction": "ES",
+  "source": "BOE (Boletin Oficial del Estado) - datosabiertos API",
+  "package": "es-eli-mcp",
+  "getTool": "es_get_act",
+  "acts": [
+    { "id": "LOPDGDD", "args": { "boe_id": "BOE-A-2018-16673" }, "expect": "Protección de Datos Personales y garantía de los derechos digitales" },
+    { "id": "CE1978", "args": { "boe_id": "BOE-A-1978-31229" }, "expect": "Constitución Española" },
+    { "id": "CC", "args": { "boe_id": "BOE-A-1889-4763" }, "expect": "por el que se publica el Código Civil" },
+    { "id": "CP1995", "args": { "boe_id": "BOE-A-1995-25444" }, "expect": "Ley Orgánica 10/1995, de 23 de noviembre, del Código Penal" }
+  ]
+}

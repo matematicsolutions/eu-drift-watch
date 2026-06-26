@@ -1,0 +1,12 @@
+{
+  "jurisdiction": "LU",
+  "source": "Legilux open data (data.legilux.public.lu, jolux RDF + Akoma Ntoso)",
+  "package": "lu-eli-mcp",
+  "getTool": "lu_get_act",
+  "_note": "Luksemburg jest ELI-NATIVE: stabilnym ID jest jolux Work ELI (eli/etat/leg/loi/RRRR/MM/DD/aXXX/jo). lu_get_act dereferencuje RDF po `eli`. BRAK free-text search (Legilux nie ma endpointu wyszukiwania) - ELI mozna pozyskac TYLKO po wspolrzednych, dlatego kotwice pochodza z fixtures/smoke testu konektora (eli/etat/leg/loi/2018/08/01/a686/jo + linki cites z tego aktu). Tryb get (deterministyczny, skan wszystkich stringow odpowiedzi). Tytul kanoniczny=jolux:title po FRANCUSKU (langs=[\"fr\"]); `expect` = faktyczny, dystynktywny token zwroconego tytulu (snapshot live, nie zgadniety) = baseline driftu.",
+  "acts": [
+    { "id": "RGPD2018", "args": { "eli": "eli/etat/leg/loi/2018/08/01/a686/jo" }, "expect": "Commission nationale pour la protection des données" },
+    { "id": "CODEPENAL1879", "args": { "eli": "eli/etat/leg/loi/1879/06/18/n1/jo" }, "expect": "portant révision du Code pénal" },
+    { "id": "NOTARIAT1976", "args": { "eli": "eli/etat/leg/loi/1976/12/09/n1/jo" }, "expect": "relative à l'organisation du notariat" }
+  ]
+}

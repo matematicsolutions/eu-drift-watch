@@ -1,0 +1,76 @@
+{
+  "generated": "2026-06-26",
+  "jurisdictions": 8,
+  "total_acts": 32,
+  "total_ok": 32,
+  "all_green": true,
+  "skipped": [
+    "FR"
+  ],
+  "results": [
+    {
+      "jurisdiction": "AT",
+      "source": "RIS Bundesrecht (data.bka.gv.at)",
+      "acts": 5,
+      "ok": 5,
+      "status": "OK",
+      "exit": 0
+    },
+    {
+      "jurisdiction": "DE",
+      "source": "NeuRIS (rechtsinformationen.bund.de)",
+      "acts": 4,
+      "ok": 4,
+      "status": "OK",
+      "exit": 0
+    },
+    {
+      "jurisdiction": "ES",
+      "source": "BOE (Boletin Oficial del Estado) - datosabiertos API",
+      "acts": 4,
+      "ok": 4,
+      "status": "OK",
+      "exit": 0
+    },
+    {
+      "jurisdiction": "FI",
+      "source": "Finlex open data (opendata.finlex.fi, Akoma Ntoso)",
+      "acts": 4,
+      "ok": 4,
+      "status": "OK",
+      "exit": 0
+    },
+    {
+      "jurisdiction": "IE",
+      "source": "Irish Statute Book (irishstatutebook.ie)",
+      "acts": 4,
+      "ok": 4,
+      "status": "OK",
+      "exit": 0
+    },
+    {
+      "jurisdiction": "LU",
+      "source": "Legilux open data (data.legilux.public.lu, jolux RDF + Akoma Ntoso)",
+      "acts": 3,
+      "ok": 3,
+      "status": "OK",
+      "exit": 0
+    },
+    {
+      "jurisdiction": "NL",
+      "source": "KOOP SRU consolidated law (BWB, Basiswettenbestand, zoekservice.overheid.nl)",
+      "acts": 4,
+      "ok": 4,
+      "status": "OK",
+      "exit": 0
+    },
+    {
+      "jurisdiction": "SE",
+      "source": "Riksdagen open data (data.riksdagen.se) - SFS",
+      "acts": 4,
+      "ok": 4,
+      "status": "OK",
+      "exit": 0
+    }
+  ]
+}

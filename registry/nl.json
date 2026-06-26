@@ -1,0 +1,13 @@
+{
+  "jurisdiction": "NL",
+  "source": "KOOP SRU consolidated law (BWB, Basiswettenbestand, zoekservice.overheid.nl)",
+  "package": "nl-eli-mcp",
+  "getTool": "nl_get_act",
+  "_note": "Holandia NIE publikuje natywnego ELI na skonsolidowanym BWB - stabilnym ID jest identyfikator BWBR........ (`bwb_id`). nl_get_act(bwb_id, on_date?) filtruje dcterms.identifier=BWBR... + geldigheidsdatum; `on_date` domyslnie dzis (wersja w mocy dzisiaj) -> POMINIETE. Kazdy akt ma ~233 wersje (toestanden), konektor zwija do wersji w mocy. Tytul kanoniczny = `citeertitel` (zwracany jako human_readable_citation). `expect` = wyrozniajacy token FAKTYCZNIE zwroconego tytulu (snapshot live 2026-06-26), nie zgadniety - to baseline driftu.",
+  "acts": [
+    { "id": "AWB", "args": { "bwb_id": "BWBR0005537" }, "expect": "Algemene wet bestuursrecht" },
+    { "id": "GRONDWET", "args": { "bwb_id": "BWBR0001840" }, "expect": "Grondwet" },
+    { "id": "SR", "args": { "bwb_id": "BWBR0001854" }, "expect": "Wetboek van Strafrecht" },
+    { "id": "BW1", "args": { "bwb_id": "BWBR0002656" }, "expect": "Burgerlijk Wetboek Boek 1" }
+  ]
+}

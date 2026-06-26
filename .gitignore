@@ -1,0 +1,14 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Local runtime (never source)
+.matematic/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Note: registry/*.json, badge.json and report.json ARE committed.
+# CI refreshes badge.json/report.json on every run; shields.io reads badge.json.

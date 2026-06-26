@@ -1,0 +1,12 @@
+{
+  "jurisdiction": "SE",
+  "source": "Riksdagen open data (data.riksdagen.se) - SFS",
+  "package": "se-eli-mcp",
+  "getTool": "se_get_act",
+  "acts": [
+    { "id": "SFS2018218", "args": { "sfs_number": "2018:218" }, "expect": "kompletterande" },
+    { "id": "RF1974152",  "args": { "sfs_number": "1974:152" }, "expect": "regeringsform" },
+    { "id": "BRB1962700", "args": { "sfs_number": "1962:700" }, "expect": "Brottsbalk" },
+    { "id": "FVL2017900", "args": { "sfs_number": "2017:900" }, "expect": "Förvaltningslag" }
+  ]
+}
