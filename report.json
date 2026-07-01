@@ -1,11 +1,11 @@
 {
-  "generated": "2026-06-26",
+  "generated": "2026-07-01",
   "jurisdictions": 9,
   "total_acts": 33,
-  "total_ok": 33,
+  "total_ok": 32,
   "drift_jurisdictions": 0,
-  "unreachable_jurisdictions": 0,
-  "all_green": true,
+  "unreachable_jurisdictions": 1,
+  "all_green": false,
   "skipped": [],
   "results": [
     {
@@ -20,9 +20,9 @@
       "jurisdiction": "DE",
       "source": "NeuRIS (rechtsinformationen.bund.de)",
       "acts": 4,
-      "ok": 4,
-      "status": "OK",
-      "exit": 0
+      "ok": 3,
+      "status": "ERROR",
+      "exit": 3
     },
     {
       "jurisdiction": "ES",
