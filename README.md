@@ -15,7 +15,7 @@ Each jurisdiction has a registry, `registry/<cc>.json`, listing anchor acts with
 ```bash
 node check.mjs registry/fi.json
 # [OK   ] TSL2018  (get) -> Dataskyddslag
-# FI: 4/4 zgodnych z rejestrem
+# FI: 4/4 match the registry
 
 node aggregate.mjs        # every keyless jurisdiction -> report.json + badge.json
 ```
@@ -32,11 +32,11 @@ The registry is pure data: each act is `{ id, tool?, args, expect, mode? }` and 
 | Jur | Acts | Mode | Source | Stable id |
 |-----|------|------|--------|-----------|
 | DE  | 4 | get | NeuRIS (rechtsinformationen.bund.de) | ELI |
-| AT  | 5 | search | RIS (data.bka.gv.at) | — (search only) |
-| ES  | 4 | get | BOE (boe.es) | BOE-A-… id |
+| AT  | 5 | search | RIS (data.bka.gv.at) | - (search only) |
+| ES  | 4 | get | BOE (boe.es) | BOE-A-... id |
 | FI  | 4 | get | Finlex (opendata.finlex.fi) | year + number |
 | IE  | 4 | get | Irish Statute Book | year + number + type |
-| NL  | 4 | get | KOOP SRU (BWB) | BWBR… id |
+| NL  | 4 | get | KOOP SRU (BWB) | BWBR... id |
 | SE  | 4 | get | Riksdagen (data.riksdagen.se) | SFS number |
 | LU  | 3 | get | Legilux (data.legilux.public.lu) | ELI (native) |
 | FR  | 1 | get | Legifrance via PISTE | LEGITEXT id (**credentials**) |
@@ -70,7 +70,7 @@ Requires Node 18+ and [`uv`](https://docs.astral.sh/uv/) (for `uvx`). Each conne
 
 `.github/workflows/drift-watch.yml` runs `aggregate.mjs` on the first of each month (and on demand), then commits the refreshed `badge.json` back to `main`. France is included only if `FR_ELI_CLIENT_ID` / `FR_ELI_CLIENT_SECRET` are set as repository secrets.
 
-The job distinguishes a real change from a flaky source. A government API that times out or 500s is retried, then classified as **unreachable** (yellow badge), and the job still passes — a momentary outage is not a legal drift and should not page anyone. Only a real **drift** — an act that resolves but no longer carries its recorded title — turns the badge red and fails the job. So a failure email means a statute actually changed, not that a server hiccuped.
+The job distinguishes a real change from a flaky source. A government API that times out or 500s is retried, then classified as **unreachable** (yellow badge), and the job still passes - a momentary outage is not a legal drift and should not page anyone. Only a real **drift** - an act that resolves but no longer carries its recorded title - turns the badge red and fails the job. So a failure email means a statute actually changed, not that a server hiccuped.
 
 ## Registry format
 
@@ -88,7 +88,7 @@ The job distinguishes a real change from a flaky source. A government API that t
 
 - `package`: the connector run via `uvx`.
 - `getTool` / `searchTool`: default tool per mode (an act may override with `tool`).
-- `acts[].args`: passed verbatim as the tool-call arguments. The tool signature differs per country (`de_get_act{eli}`, `fi_get_act{year,number}`, `se_get_act{sfs_number}`, …); read the connector's `server.py`.
+- `acts[].args`: passed verbatim as the tool-call arguments. The tool signature differs per country (`de_get_act{eli}`, `fi_get_act{year,number}`, `se_get_act{sfs_number}`, ...); read the connector's `server.py`.
 - `acts[].expect`: a distinctive substring of the title the source returns live.
 - `acts[].mode`: `get` (default) or `search`.
 - `requiresCreds: true`: registry excluded from the default run (needs credentials).
