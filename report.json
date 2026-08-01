@@ -1,8 +1,8 @@
 {
-  "generated": "2026-07-01",
+  "generated": "2026-08-01",
   "jurisdictions": 9,
   "total_acts": 33,
-  "total_ok": 32,
+  "total_ok": 31,
   "drift_jurisdictions": 0,
   "unreachable_jurisdictions": 1,
   "all_green": false,
@@ -20,7 +20,7 @@
       "jurisdiction": "DE",
       "source": "NeuRIS (rechtsinformationen.bund.de)",
       "acts": 4,
-      "ok": 3,
+      "ok": 2,
       "status": "ERROR",
       "exit": 3
     },
