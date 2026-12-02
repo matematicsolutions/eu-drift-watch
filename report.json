@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-01",
+  "generated": "2026-12-02",
   "jurisdictions": 9,
   "total_acts": 33,
-  "total_ok": 29,
-  "drift_jurisdictions": 0,
+  "total_ok": 26,
+  "drift_jurisdictions": 1,
   "unreachable_jurisdictions": 1,
   "all_green": false,
   "skipped": [],
@@ -36,9 +36,9 @@
       "jurisdiction": "FI",
       "source": "Finlex open data (opendata.finlex.fi, Akoma Ntoso)",
       "acts": 4,
-      "ok": 4,
-      "status": "OK",
-      "exit": 0
+      "ok": 1,
+      "status": "DRIFT",
+      "exit": 1
     },
     {
       "jurisdiction": "FR",
